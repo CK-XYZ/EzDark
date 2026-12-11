@@ -1,0 +1,14 @@
+# Chrome extension signing keys and packaged builds
+*.pem
+*.crx
+/extension.zip
+/EzDark.zip
+
+# Local browser test output
+/playwright-report/
+/test-results/
+
+# OS metadata
+.DS_Store
+Thumbs.db
+Desktop.ini

@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>EzDark browser regression checks</title>
+<style>
+  body { font: 18px/1.5 system-ui; margin: 2rem; color: #242629; background: #fff; }
+  body.dark { background: #17191a; color: #ededed; }
+  article { background: #f1f2f3; border: 1px solid #ccc; padding: 1rem; }
+  .brand { background: #f4bc28; padding: .4rem 1rem; }
+  .drawing { background: linear-gradient(90deg, #def, #fcd); }
+  textarea { display: block; }
+</style>
+<h1>Reading surface</h1>
+<article>
+  <p>A paragraph with a <a href="#details">link to details</a>.</p>
+  <button class="brand">Continue</button>
+  <p class="drawing">Illustration with a gradient</p>
+  <label>Notes <textarea>Original text</textarea></label>
+  <p style="background:oklch(95% 0 0);color:oklch(28% 0 0)">Modern CSS colours</p>
+  <div contenteditable="true">Editable note</div>
+  <svg width="40" height="32" aria-label="Artwork"><rect width="40" height="32" fill="#ab342d"/></svg>
+</article>
+<p id="details">Details</p>
+<pre id="result">Running checks…</pre>
+<script src="engine-check.js"></script>
+<script src="../extension/theme.js"></script>
+</html>

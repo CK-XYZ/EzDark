@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EzDark · Site appearance</title>
+  <link rel="stylesheet" href="popup.css">
+  <script defer src="popup.js"></script>
+</head>
+<body>
+  <main>
+    <h1>EzDark</h1>
+    <p id="site"></p>
+    <fieldset aria-label="Site appearance" hidden>
+      <label><input name="mode" type="radio" value="off"><span>Off</span></label>
+      <label><input name="mode" type="radio" value="dim"><span>Dim</span></label>
+      <label><input name="mode" type="radio" value="midnight"><span>Midnight</span></label>
+    </fieldset>
+    <p id="status" role="status"></p>
+  </main>
+</body>
+</html>
